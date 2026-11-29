@@ -17,7 +17,7 @@
 
   // Latest desktop version, its date and the zip sizes.
   function mb(n) { return Math.round(n / 1048576) + ' MB'; }
-  fetch('https://api.github.com/repos/NicolasCunha/idle-card-shop-game/releases/latest')
+  fetch('https://api.github.com/repos/NicolasCunha/idle-card-shop-core/releases/latest')
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (rel) {
       if (!rel || !rel.tag_name) return;
