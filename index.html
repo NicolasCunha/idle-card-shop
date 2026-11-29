@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1120">
+  <title>IdleCardShop: a calm idle game about running a card shop</title>
+  <meta name="description" content="A free, calm idle game about running a trading card shop. Buy boosters, open them, sell the spares and complete your binder. Windows and Linux.">
+  <link rel="icon" type="image/png" href="site/favicon.png">
+  <link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+  <nav class="top">
+    <div class="wrap">
+      <a class="brand" href="#"><img src="site/icon.png" width="28" height="28" alt="">IdleCardShop</a>
+      <div class="links">
+        <a href="#play">How it plays</a>
+        <a href="#features">Features</a>
+        <a href="#download">Install</a>
+        <a href="https://github.com/NicolasCunha/idle-card-shop-game/releases/latest">Release notes</a>
+        <a class="btn primary small" href="#download">Download</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap two">
+      <div>
+        <h1>IdleCardShop</h1>
+        <p class="tag">A calm idle game about running a trading card shop. Buy boosters, open them, sell the spares and complete your binder.</p>
+        <div class="dl">
+          <a class="btn primary" data-asset="windows" href="https://github.com/NicolasCunha/idle-card-shop-game/releases/latest/download/IdleCardShop-windows.zip">Download for Windows</a>
+          <a class="btn" data-asset="linux" href="https://github.com/NicolasCunha/idle-card-shop-game/releases/latest/download/IdleCardShop-linux.zip">Download for Linux</a>
+        </div>
+        <p class="meta">Free · <span class="version">latest version</span> · updates itself · <a href="https://github.com/NicolasCunha/idle-card-shop-game/releases">all versions</a></p>
+      </div>
+      <figure class="shot"><img src="site/shots/shop.png" alt="The shop floor with the four steps of the shop below it"></figure>
+    </div>
+  </header>
+
+  <section id="web-save" class="wrap notice" hidden>
+    <div>
+      <h2>The browser version has closed</h2>
+      <p>Your shop is still saved in this browser. Export it, then import it in the desktop game: Settings, Import.</p>
+    </div>
+    <div class="notice-act">
+      <button class="btn primary" id="export">Export save</button>
+      <span id="export-done" class="ok" hidden>Saved to your downloads.</span>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="play">
+      <h2>How it plays</h2>
+      <p class="lead">You run a small card shop. Nothing rushes you: no timers, no penalties, no ads. The shop keeps going while you are away.</p>
+      <ol class="loop">
+        <li><b>Buy</b> boosters from the distributor or rival shops.</li>
+        <li><b>Open</b> them one card at a time, the rarest last.</li>
+        <li><b>Put on sale</b> the spares at market price or your own.</li>
+        <li><b>Sell</b> at the counter. Each customer tells you what they think of your prices.</li>
+      </ol>
+      <div class="grid three">
+        <figure class="shot"><img src="site/shots/opening.png" alt="Opening a booster" loading="lazy"><figcaption>Open boosters</figcaption></figure>
+        <figure class="shot"><img src="site/shots/counter.png" alt="The counter: showcase and customers" loading="lazy"><figcaption>Sell at the counter</figcaption></figure>
+        <figure class="shot"><img src="site/shots/card.jpg" alt="A card in full size" loading="lazy"><figcaption>Every card up close</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="features" class="two">
+      <div>
+        <h2>Then let it run</h2>
+        <ul class="features">
+          <li><b>Staff.</b> Hire people to buy, open and price for you, train them, or give them routines you build step by step.</li>
+          <li><b>Market.</b> Card and booster prices move every market day. The ticker shows the biggest moves.</li>
+          <li><b>Binder.</b> Complete each collection. A star marks a full set.</li>
+          <li><b>Collections.</b> Thirty classic sets, released one after another as you play.</li>
+          <li><b>Grow.</b> Warehouses, upgrades, marketing, achievements and 13 color themes.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="site/shots/staff.png" alt="The staff room team table" loading="lazy"><figcaption>Your team</figcaption></figure>
+    </section>
+
+    <section id="download" class="two">
+      <div>
+        <h2>Install</h2>
+        <ol class="steps">
+          <li>Download the zip for your system and unzip it.</li>
+          <li>Run <code>IdleCardShop.exe</code> (Windows) or <code>IdleCardShop.x86_64</code> (Linux).</li>
+          <li>Keep the <code>packs</code> folder next to the game: it holds the card images.</li>
+        </ol>
+        <p>The game checks for a new version when it starts and downloads only what changed. Coming from the browser version? Import your save in Settings.</p>
+      </div>
+      <div class="card">
+        <h3>Download <span class="version">latest version</span></h3>
+        <a class="btn primary block" data-asset="windows" href="https://github.com/NicolasCunha/idle-card-shop-game/releases/latest/download/IdleCardShop-windows.zip">Windows <span class="size" data-size="windows"></span></a>
+        <a class="btn block" data-asset="linux" href="https://github.com/NicolasCunha/idle-card-shop-game/releases/latest/download/IdleCardShop-linux.zip">Linux <span class="size" data-size="linux"></span></a>
+        <p class="meta"><span class="date"></span><a href="https://github.com/NicolasCunha/idle-card-shop-game/releases/latest">Release notes</a> · <a href="https://github.com/NicolasCunha/idle-card-shop-game/releases">All versions</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>IdleCardShop is a free, non-profit fan game. It is not affiliated with or endorsed by Nintendo, The Pokémon Company, Creatures, GAME FREAK or Wizards of the Coast. Card names and images belong to their owners.</p>
+    <p><a href="https://github.com/NicolasCunha/idle-card-shop-game">Source on GitHub</a> · <a href="https://github.com/NicolasCunha/idle-card-shop-game/releases/latest">Release notes</a></p>
+  </footer>
+
+  <script src="site/site.js"></script>
+</body>
+</html>
